@@ -10,7 +10,7 @@ public class Enemigo : MonoBehaviour
 
     void Start()
     {
-        
+        manager = GameObject.FindGameObjectWithTag("conta");
     }
 
     // Update is called once per frame

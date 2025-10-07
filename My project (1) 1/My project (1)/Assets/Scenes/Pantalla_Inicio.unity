@@ -418,7 +418,7 @@ RectTransform:
   m_GameObject: {fileID: 550468675}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 7.795703, y: 7.847718, z: 2.9275167}
+  m_LocalScale: {x: 8.105848, y: 8.159932, z: 3.0439854}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1984498478}
@@ -753,6 +753,8 @@ MonoBehaviour:
   botonPausa: {fileID: 0}
   botonMenu: {fileID: 0}
   botonReinicio: {fileID: 0}
+  panelGameOver: {fileID: 0}
+  VidaScript: {fileID: 0}
 --- !u!4 &1606618264
 Transform:
   m_ObjectHideFlags: 0
@@ -1032,7 +1034,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
